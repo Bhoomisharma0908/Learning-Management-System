@@ -1,0 +1,1281 @@
+<!doctype html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>EduSphere LMS</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+          darkMode: 'class',
+          theme: {
+            extend: {
+              colors: {
+                primary: '#7c3aed',
+                accent: '#06b6d4',
+                slateGlass: 'rgba(15,23,42,0.6)'
+              }
+            }
+          }
+        }
+    </script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="bg-[#0b1220] text-slate-200 font-inter min-h-screen">
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="w-full sticky top-0 z-40 backdrop-blur glass border-b border-white/6">
+
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+
+
+        <div class="flex items-center gap-3">
+
+            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-black font-bold">
+                E
+            </div>
+
+
+            <div>
+
+                <a href="#home" class="text-lg font-semibold tracking-wide">
+                    EduSphere LMS
+                </a>
+
+                <div class="text-xs text-slate-400">
+                    Learn. Build. Repeat.
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+
+            <a href="#home"
+               class="nav-link px-3 py-2 rounded hover:bg-white/3">
+                Home
+            </a>
+
+
+            <a href="#courses"
+               class="nav-link px-3 py-2 rounded hover:bg-white/3">
+                Courses
+            </a>
+
+
+            <a href="#about"
+               class="nav-link px-3 py-2 rounded hover:bg-white/3">
+                About
+            </a>
+
+
+            <a href="#support"
+               class="nav-link px-3 py-2 rounded hover:bg-white/3">
+                Help
+            </a>
+
+
+            <a href="#payment"
+               class="nav-link px-3 py-2 rounded bg-primary text-black">
+                Payments
+            </a>
+
+
+        </nav>
+
+
+
+        <div class="flex items-center gap-3">
+
+            <button id="themeToggle"
+                    class="p-2 rounded-md hover:bg-white/3">
+                🌙
+            </button>
+
+
+            <button id="loginBtn"
+                    class="px-3 py-2 rounded bg-white/5 hover:bg-white/6">
+                Login
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="max-w-7xl mx-auto p-6 space-y-8">
+
+
+
+    <!-- ================= HOME PAGE ================= -->
+
+
+    <section data-page="home" class="page">
+
+
+        <div class="grid md:grid-cols-2 gap-6 items-center">
+
+
+            <div class="space-y-4">
+
+
+                <h1 class="text-4xl font-extrabold leading-tight">
+
+
+                    Learn modern web skills —
+
+                    <span class="text-gradient bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
+
+build real projects
+
+</span>
+
+
+                </h1>
+
+
+
+                <p class="text-slate-400">
+
+                    Interactive courses, live projects, community support and certificates.
+                    Our dark UI keeps focus on content and makes long sessions gentle on eyes.
+
+                </p>
+
+
+
+                <div class="flex gap-3">
+
+
+                    <a href="#courses"
+                       class="px-4 py-2 rounded bg-accent text-black font-medium">
+
+                        Browse Courses
+
+                    </a>
+
+
+                    <a href="#about"
+                       class="px-4 py-2 rounded border border-white/6">
+
+                        Why LMS?
+
+                    </a>
+
+
+                </div>
+
+
+
+                <div class="mt-6 grid grid-cols-3 gap-3">
+
+
+
+                    <div class="p-3 glass rounded card-shadow">
+
+                        <div class="text-sm text-slate-400">
+                            Students
+                        </div>
+
+                        <div class="text-2xl font-bold">
+                            24.5k
+                        </div>
+
+                    </div>
+
+
+
+
+                    <div class="p-3 glass rounded card-shadow">
+
+                        <div class="text-sm text-slate-400">
+                            Courses
+                        </div>
+
+                        <div class="text-2xl font-bold">
+                            128
+                        </div>
+
+                    </div>
+
+
+
+
+                    <div class="p-3 glass rounded card-shadow">
+
+                        <div class="text-sm text-slate-400">
+                            Rating
+                        </div>
+
+                        <div class="text-2xl font-bold">
+                            4.8 ★
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="p-6 glass rounded-lg card-shadow">
+
+
+                <h3 class="font-semibold mb-3">
+                    Featured Courses
+                </h3>
+
+
+                <div class="space-y-3">
+
+
+                    <article class="flex items-start gap-4">
+
+
+                        <div class="w-12 h-12 rounded-md bg-gradient-to-br from-primary to-accent flex items-center justify-center text-black font-bold">
+
+                            JS
+
+                        </div>
+
+
+                        <div>
+
+                            <div class="font-medium">
+                                Fullstack JavaScript
+                            </div>
+
+
+                            <div class="text-xs text-slate-400">
+                                Build 7 projects • 40 hrs
+                            </div>
+
+
+                        </div>
+
+
+                        <div class="ml-auto text-sm">
+
+                            <a href="#courses"
+                               class="px-3 py-1 rounded bg-white/6">
+
+                                View
+
+                            </a>
+
+                        </div>
+
+
+                    </article>
+
+
+
+                    <article class="flex items-start gap-4">
+
+
+                        <div class="w-12 h-12 rounded-md bg-gradient-to-br from-primary to-accent flex items-center justify-center text-black font-bold">
+
+                            UI
+
+                        </div>
+
+
+                        <div>
+
+                            <div class="font-medium">
+                                UI/UX Design
+                            </div>
+
+
+                            <div class="text-xs text-slate-400">
+                                Design systems • Prototyping
+                            </div>
+
+
+                        </div>
+
+
+                        <div class="ml-auto text-sm">
+
+                            <a href="#courses"
+                               class="px-3 py-1 rounded bg-white/6">
+
+                                View
+
+                            </a>
+
+                        </div>
+
+
+                    </article>
+
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+    <!-- ================= COURSES PAGE ================= -->
+
+    <section data-page="courses" class="page hidden">
+
+
+        <div class="flex items-center justify-between">
+
+
+            <h2 class="text-2xl font-bold">
+                Courses
+            </h2>
+
+
+
+            <div class="flex items-center gap-2">
+
+
+                <input
+                        id="search"
+                        placeholder="Search courses"
+                        class="px-3 py-2 rounded bg-white/5"
+                />
+
+
+
+                <select
+                        id="filter"
+                        class="px-3 py-2 rounded bg-white/5">
+
+
+                    <option value="all">
+                        All
+                    </option>
+
+
+                    <option value="frontend">
+                        Frontend
+                    </option>
+
+
+                    <option value="backend">
+                        Backend
+                    </option>
+
+
+                    <option value="design">
+                        Design
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+        <div
+                id="coursesGrid"
+                class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+            <!-- JavaScript will add course cards here -->
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+    <!-- ================= ABOUT PAGE ================= -->
+
+
+    <section data-page="about" class="page hidden">
+
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+
+
+            <div class="glass p-6 rounded card-shadow">
+
+
+                <h3 class="text-xl font-semibold">
+                    About Us
+                </h3>
+
+
+
+                <p class="text-slate-400 mt-3">
+
+                    We are a community-focused LMS building
+                    project-first courses. Our platform focuses
+                    on practical skills and connects learners
+                    with mentors.
+
+                </p>
+
+
+
+                <ul class="mt-4 space-y-2 text-slate-300">
+
+
+                    <li>
+                        • Project-based curriculum
+                    </li>
+
+
+                    <li>
+                        • Mentor support & code reviews
+                    </li>
+
+
+                    <li>
+                        • Certificates & career guidance
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+
+
+            <div class="glass p-6 rounded card-shadow">
+
+
+                <h3 class="text-xl font-semibold">
+                    Team & Mission
+                </h3>
+
+
+
+                <p class="text-slate-400 mt-3">
+
+                    Our mission is to make practical tech education
+                    accessible and create industry-ready learners.
+
+                </p>
+
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <!-- ================= SUPPORT PAGE ================= -->
+
+
+    <section data-page="support" class="page hidden">
+
+
+        <div class="glass p-6 rounded card-shadow">
+
+
+            <h3 class="text-xl font-semibold">
+                Help & Support
+            </h3>
+
+
+
+            <p class="text-slate-400 mt-2">
+
+                Need help? Check docs or contact our support team.
+
+            </p>
+
+
+
+
+            <div class="mt-4 grid md:grid-cols-2 gap-4">
+
+
+
+                <div class="p-4 bg-white/3 rounded">
+
+
+                    <h4 class="font-medium">
+                        FAQ
+                    </h4>
+
+
+
+                    <p class="text-slate-300 text-sm mt-2">
+
+                        Common questions about courses,
+                        payments and certificates.
+
+                    </p>
+
+
+
+                </div>
+
+
+
+
+
+                <div class="p-4 bg-white/3 rounded">
+
+
+                    <h4 class="font-medium">
+                        Contact
+                    </h4>
+
+
+
+                    <p class="text-slate-300 text-sm mt-2">
+
+                        Email: support@edusphere.com
+
+                    </p>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+    <!-- ================= COURSES PAGE ================= -->
+
+    <section data-page="courses" class="page hidden">
+
+
+        <div class="flex items-center justify-between">
+
+
+            <h2 class="text-2xl font-bold">
+                Courses
+            </h2>
+
+
+
+            <div class="flex items-center gap-2">
+
+
+                <input
+                        id="search"
+                        placeholder="Search courses"
+                        class="px-3 py-2 rounded bg-white/5"
+                />
+
+
+
+                <select
+                        id="filter"
+                        class="px-3 py-2 rounded bg-white/5">
+
+
+                    <option value="all">
+                        All
+                    </option>
+
+
+                    <option value="frontend">
+                        Frontend
+                    </option>
+
+
+                    <option value="backend">
+                        Backend
+                    </option>
+
+
+                    <option value="design">
+                        Design
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+        <div
+                id="coursesGrid"
+                class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+            <!-- JavaScript will add course cards here -->
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+    <!-- ================= ABOUT PAGE ================= -->
+
+
+    <section data-page="about" class="page hidden">
+
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+
+
+            <div class="glass p-6 rounded card-shadow">
+
+
+                <h3 class="text-xl font-semibold">
+                    About Us
+                </h3>
+
+
+
+                <p class="text-slate-400 mt-3">
+
+                    We are a community-focused LMS building
+                    project-first courses. Our platform focuses
+                    on practical skills and connects learners
+                    with mentors.
+
+                </p>
+
+
+
+                <ul class="mt-4 space-y-2 text-slate-300">
+
+
+                    <li>
+                        • Project-based curriculum
+                    </li>
+
+
+                    <li>
+                        • Mentor support & code reviews
+                    </li>
+
+
+                    <li>
+                        • Certificates & career guidance
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+
+
+            <div class="glass p-6 rounded card-shadow">
+
+
+                <h3 class="text-xl font-semibold">
+                    Team & Mission
+                </h3>
+
+
+
+                <p class="text-slate-400 mt-3">
+
+                    Our mission is to make practical tech education
+                    accessible and create industry-ready learners.
+
+                </p>
+
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <!-- ================= SUPPORT PAGE ================= -->
+
+
+    <section data-page="support" class="page hidden">
+
+
+        <div class="glass p-6 rounded card-shadow">
+
+
+            <h3 class="text-xl font-semibold">
+                Help & Support
+            </h3>
+
+
+
+            <p class="text-slate-400 mt-2">
+
+                Need help? Check docs or contact our support team.
+
+            </p>
+
+
+
+
+            <div class="mt-4 grid md:grid-cols-2 gap-4">
+
+
+
+                <div class="p-4 bg-white/3 rounded">
+
+
+                    <h4 class="font-medium">
+                        FAQ
+                    </h4>
+
+
+
+                    <p class="text-slate-300 text-sm mt-2">
+
+                        Common questions about courses,
+                        payments and certificates.
+
+                    </p>
+
+
+
+                </div>
+
+
+
+
+
+                <div class="p-4 bg-white/3 rounded">
+
+
+                    <h4 class="font-medium">
+                        Contact
+                    </h4>
+
+
+
+                    <p class="text-slate-300 text-sm mt-2">
+
+                        Email: support@edusphere.com
+
+                    </p>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+    <!-- ================= PAYMENT PAGE ================= -->
+
+    <section data-page="payment" class="page hidden">
+
+
+        <div class="glass p-6 rounded card-shadow max-w-3xl mx-auto">
+
+
+            <h2 class="text-2xl font-bold">
+                Secure Checkout
+            </h2>
+
+
+
+            <p class="text-slate-400 mt-2">
+
+                Pay using UPI, Card or Net Banking.
+                This is a demo payment page.
+
+            </p>
+
+
+
+
+            <form id="paymentForm" class="mt-4 space-y-4">
+
+
+
+                <div>
+
+
+                    <label class="text-sm text-slate-300">
+
+                        Select payment method
+
+                    </label>
+
+
+
+
+                    <div class="mt-2 flex gap-3">
+
+
+                        <label class="p-3 rounded bg-white/5 flex-1 text-center cursor-pointer">
+
+
+                            <input
+                                    type="radio"
+                                    name="method"
+                                    value="upi"
+                                    checked
+                                    class="hidden"
+                            />
+
+
+                            <div class="font-medium">
+                                UPI
+                            </div>
+
+
+                            <div class="text-xs text-slate-400">
+                                Fast & simple
+                            </div>
+
+
+                        </label>
+
+
+
+
+
+                        <label class="p-3 rounded bg-white/5 flex-1 text-center cursor-pointer">
+
+
+                            <input
+                                    type="radio"
+                                    name="method"
+                                    value="card"
+                                    class="hidden"
+                            />
+
+
+                            <div class="font-medium">
+                                Card
+                            </div>
+
+
+                            <div class="text-xs text-slate-400">
+                                Visa / Mastercard
+                            </div>
+
+
+                        </label>
+
+
+
+
+
+                        <label class="p-3 rounded bg-white/5 flex-1 text-center cursor-pointer">
+
+
+                            <input
+                                    type="radio"
+                                    name="method"
+                                    value="netbanking"
+                                    class="hidden"
+                            />
+
+
+                            <div class="font-medium">
+                                Netbanking
+                            </div>
+
+
+                            <div class="text-xs text-slate-400">
+                                Multiple banks
+                            </div>
+
+
+                        </label>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+                <!-- UPI -->
+
+
+                <div id="upiSection">
+
+
+                    <label class="text-sm text-slate-300">
+
+                        UPI ID
+
+                    </label>
+
+
+
+                    <input
+                            id="upiId"
+                            type="text"
+                            placeholder="name@upi"
+                            class="w-full mt-2 px-3 py-2 rounded bg-white/5"
+                    />
+
+
+                </div>
+
+
+
+
+
+                <!-- Card -->
+
+
+                <div id="cardSection" class="hidden">
+
+
+                    <input
+                            id="cardNumber"
+                            placeholder="Card Number"
+                            class="w-full px-3 py-2 rounded bg-white/5"
+                    />
+
+
+                    <input
+                            id="cardName"
+                            placeholder="Name on Card"
+                            class="w-full mt-3 px-3 py-2 rounded bg-white/5"
+                    />
+
+
+                    <div class="grid grid-cols-2 gap-3 mt-3">
+
+
+                        <input
+                                placeholder="MM/YY"
+                                class="px-3 py-2 rounded bg-white/5"
+                        />
+
+
+
+                        <input
+                                placeholder="CVV"
+                                class="px-3 py-2 rounded bg-white/5"
+                        />
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+                <!-- Net Banking -->
+
+
+                <div id="netSection" class="hidden">
+
+
+                    <label class="text-sm">
+
+                        Choose Bank
+
+                    </label>
+
+
+
+                    <select class="w-full mt-2 px-3 py-2 rounded bg-white/5">
+
+
+                        <option>
+                            HDFC Bank
+                        </option>
+
+
+                        <option>
+                            State Bank of India
+                        </option>
+
+
+                        <option>
+                            ICICI Bank
+                        </option>
+
+
+                        <option>
+                            Axis Bank
+                        </option>
+
+
+                    </select>
+
+
+
+                </div>
+
+
+
+
+
+
+                <div class="flex justify-between items-center mt-5">
+
+
+                    <div>
+
+
+                        <div class="text-sm text-slate-400">
+                            Amount
+                        </div>
+
+
+                        <div class="text-2xl font-bold">
+                            ₹1299
+                        </div>
+
+
+                    </div>
+
+
+
+
+                    <button
+                            type="submit"
+                            class="px-4 py-2 rounded bg-accent text-black">
+
+                        Pay Now
+
+                    </button>
+
+
+                </div>
+
+
+
+
+            </form>
+
+
+
+
+
+            <div
+                    id="paymentResult"
+                    class="mt-4 hidden p-4 rounded bg-white/5">
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= STUDENT LOGIN ================= -->
+
+
+    <section data-page="student-login" class="page hidden">
+
+
+        <div class="max-w-md mx-auto glass p-6 rounded card-shadow">
+
+
+            <h2 class="text-2xl font-semibold">
+
+                Student Login
+
+            </h2>
+
+
+
+            <p class="text-slate-400 mt-2">
+
+                Login to access your courses.
+
+            </p>
+
+
+
+
+
+            <form id="studentLoginForm" class="mt-4 space-y-3">
+
+
+
+                <input
+                        id="stuEmail"
+                        type="email"
+                        placeholder="student@email.com"
+                        class="w-full px-3 py-2 rounded bg-white/5"
+                        required
+                />
+
+
+
+
+                <input
+                        id="stuPassword"
+                        type="password"
+                        placeholder="Password"
+                        class="w-full px-3 py-2 rounded bg-white/5"
+                        required
+                />
+
+
+
+
+
+                <button
+                        class="px-4 py-2 rounded bg-primary text-black">
+
+                    Sign In
+
+                </button>
+
+
+
+            </form>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= COURSE DETAILS PAGE ================= -->
+
+
+    <section data-page="course" class="page hidden">
+
+
+        <div
+                id="courseContainer"
+                class="max-w-4xl mx-auto space-y-4">
+
+
+            <!-- JavaScript will load course details -->
+
+        </div>
+
+
+    </section>
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="max-w-7xl mx-auto p-6 text-sm text-slate-500">
+
+        ©️
+        <span id="year"></span>
+
+        EduSphere LMS — Designed with ❤️
+
+    </footer>
+
+
+
+</main>
+
+
+
+<!-- JavaScript File -->
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
